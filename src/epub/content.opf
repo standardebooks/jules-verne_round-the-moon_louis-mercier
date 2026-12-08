@@ -33,12 +33,12 @@
 		<dc:title id="title">Round the Moon</dc:title>
 		<meta property="file-as" refines="#title">Round the Moon</meta>
 		<dc:subject id="subject-1">Science fiction, French - Translations into English</dc:subject>
-		<dc:subject id="subject-2">Moon--Fiction</dc:subject>
-		<dc:subject id="subject-3">Space ships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
+		<dc:subject id="subject-2">Moon--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008107821</meta>
+		<dc:subject id="subject-3">Space ships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008111361</meta>
 		<meta property="schema:genre">Fiction</meta>
